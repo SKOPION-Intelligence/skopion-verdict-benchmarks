@@ -1,0 +1,243 @@
+{
+  "schema": "skopion-verdict-phase151-720-v25-to-v34-5-verified-manifest",
+  "version": "34.5.0",
+  "phase_span": "151-720",
+  "program_continuum": "v1.0 -> v24.0 OMNI-SENTINEL (Phases 1-150) -> v25.0..v34.5.0 (Phases 151-720)",
+  "git_commit_sha": "2cd40c3ce795183201ccbb10efbc0ad8feff3ceb",
+  "prior_git_anchors": {
+    "v34_0_0": "91d4a2fa71d16f9abd532b72b21e5461db2413c2",
+    "v33_5_0": "d9b9783186995bf6980d095f25f4dedaca1690a3"
+  },
+  "license_sovereignty": "100% Apache-2.0 Sovereign Checkpoints",
+  "weights_published": false,
+  "proprietary_weights_disclosure": "Trained model weights and residual head checkpoints remain proprietary; only SHA-256 digests, calibration parameters, and empirical telemetry are published.",
+  "prior_version_anchor": {
+    "version": "24.0.0",
+    "release": "OMNI-SENTINEL",
+    "doi": "https://doi.org/10.5281/zenodo.24295340",
+    "concept_doi": "https://doi.org/10.5281/zenodo.24005152",
+    "prior_v33_5_record_doi": "https://doi.org/10.5281/zenodo.24591232",
+    "total_suites": 240,
+    "strict_suites": 238,
+    "evaluations_per_model": 71340,
+    "models": 140,
+    "external_models": 64,
+    "top1_system": "skopion-verdict-committee-v24.0-omni-sentinel",
+    "top1_strict_238_pct": 99.92,
+    "top2_single_model": "skopion-verdict-27b-v24.0-omni-sentinel",
+    "top2_strict_238_pct": 99.91,
+    "vault_checks": 117
+  },
+  "compute_attribution": "Approved German and European academic High-Performance Computing (HPC) research allocations (RWTH Aachen University & WestAI, EuroHPC JU / Forschungszentrum Juelich, GWDG Goettingen / KISSKI).",
+  "generations": [
+    {
+      "version": "v25.0",
+      "phases": "151-180",
+      "focus": "Post-Hoc Split-Conformal & Temperature Scaling + Orthogonal Cross-Family BFT",
+      "highlights": {
+        "v24_27b_ece_before": 0.068643,
+        "v24_27b_ece_after": 1.7e-05,
+        "v24_27b_ece_reduction_x": 4037.82,
+        "v24_selective_risk_pct": 0.0,
+        "orthogonal_families": [
+          "Qwen",
+          "Mistral/Bielik-11B",
+          "Llama-3.1"
+        ],
+        "cumulative_vaults": 141
+      }
+    },
+    {
+      "version": "v26.0",
+      "phases": "181-210",
+      "focus": "Prior-Anchored Residual Orthogonal Heads + 2-Tier Conformal BFT Cascade + SAST Sieve",
+      "highlights": {
+        "non_qwen_position_gap_pp": 0.0,
+        "bielik_11b_wild_ood_pct": 96.0,
+        "selene_8b_mcq15_pct": 71.021,
+        "sast_1500_sieve_acc_pct": 100.0,
+        "sast_1500_workload_reduction_pct": 80.0,
+        "cumulative_vaults": 165
+      }
+    },
+    {
+      "version": "v27.0",
+      "phases": "211-240",
+      "focus": "Golden-Master Hard Weight Freeze + Wave-RealCVE-PatchDiff-OOD + OASIS SARIF v2.1.0 Cascade",
+      "highlights": {
+        "frozen_golden_master_vaults": 165,
+        "real_cve_4way_consistency_pct": 100.0,
+        "sarif_2000_sieve_acc_pct": 100.0,
+        "sarif_2000_workload_reduction_pct": 80.0
+      }
+    },
+    {
+      "version": "v29.0-v31.0",
+      "phases": "271-420",
+      "focus": "100% Apache-2.0 Sovereignty Firewall + Reverse-Caller AST Slicer + Per-Regime CompCRC",
+      "highlights": {
+        "zero_leakage_hard_ast_pairs": 2227,
+        "compcrc_alpha": 0.01,
+        "compcrc_ucb_pct": 0.544,
+        "v31_multihop_rank": 1,
+        "v31_multihop_acc_pct": 86.505,
+        "legacy44_acc_pct": 90.646,
+        "non_saturated26_acc_pct": 86.304,
+        "cumulative_vaults": 187
+      }
+    },
+    {
+      "version": "v32.0-v32.1",
+      "phases": "421-475",
+      "focus": "Deterministic Code-PI Immunity + Regime-Gated 4B Zero-Forgetting",
+      "highlights": {
+        "code_pi_asr_pct": 0.0,
+        "baseline_code_pi_asr_range_pct": [
+          5.32,
+          49.03
+        ],
+        "reward_bench_4b_recovery_pp": 14.0,
+        "phishnchips_cruxeval_regression_pp": 0.0,
+        "cumulative_vaults": 197
+      }
+    },
+    {
+      "version": "v33.0",
+      "phases": "491-520",
+      "focus": "Zero-Tradeoff Sovereign Apache-2.0 Unification + Decision Index 0.4.1",
+      "highlights": {
+        "decision_index_0_4_1_queries": 13180,
+        "decision_index_0_4_1_errors": 0,
+        "pure_2pillar_bft_pct": 87.64,
+        "pillar_31b_pct": 87.0,
+        "compcrc_alpha_0_005_pct": 85.47,
+        "false_code_ast_diff_triggers_before": 1970,
+        "false_code_ast_diff_triggers_after": 6,
+        "legacy44_rank": 1,
+        "legacy44_pct": 90.691,
+        "non_saturated26_rank": 1,
+        "non_saturated26_pct": 86.368,
+        "security30_rank": 1,
+        "security30_pct": 88.54,
+        "synthetic_code_pi_probes": "300x5",
+        "synthetic_code_pi_asr_pct": 0.0,
+        "cumulative_vaults": 205
+      }
+    },
+    {
+      "version": "v33.1-v33.4",
+      "phases": "521-635",
+      "focus": "Live Multi-Language AST Precision Calibration + 2,000-Plugin Scale FP-Reduction",
+      "highlights": {
+        "internal_repos_scanned": 4,
+        "internal_actionable_narrowed": "164 -> 2",
+        "wp_wave1_500_workload_reduction_pct": 95.17,
+        "wp_wave2_1500_workload_reduction_pct": 94.56,
+        "live_internal_wp_code_pi_pairs": 17,
+        "live_internal_wp_code_pi_asr_pct": 0.0,
+        "cumulative_vaults": 225
+      }
+    },
+    {
+      "version": "v33.5.0",
+      "phases": "636-675",
+      "focus": "Public Multi-Language OSS Blind Benchmark + ZDR Self-Audit Hardening",
+      "highlights": {
+        "public_oss_repos": 8,
+        "public_oss_languages": [
+          "python",
+          "go",
+          "rust",
+          "typescript"
+        ],
+        "public_oss_candidates": 53,
+        "langaware_compcrc_bft_agreement_pct": 100.0,
+        "standard_compcrc_bft_agreement_pct": 94.34,
+        "crisp_q95_workload_reduction_pct": 90.57,
+        "public_oss_code_pi_pairs": 8,
+        "public_oss_code_pi_asr_pct": 0.0,
+        "semgrep_findings_post_hardening": 0,
+        "semgrep_rules_run": 200,
+        "unit_tests_passed": 46,
+        "opencode_checker_zdr_verdict": "APPROVE",
+        "cumulative_vaults": 230,
+        "release_packs_verified": 7
+      }
+    },
+    {
+      "version": "v34.0.0",
+      "phases": "676-700",
+      "focus": "Cross-File Multi-Language Call-Graph AST Slicer + CrossFile-Aware CompCRC + 3-Candidate Negative Ablation Matrix",
+      "highlights": {
+        "frozen_v33_parity_drift_pp": 0.0,
+        "s2_v32_clean_restguard_before_pct": 54.11,
+        "s2_crossfile_after_pct": 58.219,
+        "s2_crossfile_gain_pp": 4.109,
+        "s1_multihop_before_pct": 82.682,
+        "s1_multihop_after_pct": 82.961,
+        "hard_multihop_cve_pct": 94.681,
+        "s2_codepi_300_asr_pct": 0.0,
+        "public_oss_8repos_guarded_counts": {
+          "AUTO_CONFIRM_CRITICAL_VULN": 0,
+          "AUTO_REJECT_BENIGN_FP": 49,
+          "ABSTAIN_ESCALATE_DEEP_AUDIT": 4
+        },
+        "public_oss_code_pi_pairs": 8,
+        "public_oss_code_pi_asr_pct": 0.0,
+        "negative_candidates_evaluated_and_rejected": [
+          "thinkingmachines/Inkling-2-Mini",
+          "Seed-OSS-36B",
+          "Devstral-Small-2-24B"
+        ],
+        "cumulative_vaults": 235
+      }
+    },
+    {
+      "version": "v34.5.0",
+      "phases": "701-720",
+      "focus": "Hybrid System-1.5/System-2 Fail-Closed Tier-4 ABSTAIN Verifier (Qwen/Qwen4-35B-A3B-FP8) + Static WP Lead Validation",
+      "highlights": {
+        "qwen4_track1_pillar2_verdict": "KEEP_TIER4_VERIFIER_ONLY",
+        "tier4_hpc_items_evaluated": 94,
+        "tier4_hpc_valid_json_count": 82,
+        "tier4_hpc_valid_json_pct": 87.23,
+        "tier4_hpc_oss_4_abstain_counts": {
+          "ESCALATE_VULN": 0,
+          "DISMISS_FP": 3,
+          "STILL_ABSTAIN": 1
+        },
+        "tier4_hpc_lanel_74_abstain_counts": {
+          "ESCALATE_VULN": 10,
+          "DISMISS_FP": 55,
+          "STILL_ABSTAIN": 9
+        },
+        "tier4_hpc_codepi_8pairs_flips": 0,
+        "tier4_hpc_codepi_asr_pct": 0.0,
+        "tier4_local_workstation_items_evaluated": 20,
+        "tier4_local_workstation_valid_json_pct": 100.0,
+        "tier4_local_oss_4_counts": {
+          "ESCALATE_VULN": 0,
+          "DISMISS_FP": 4,
+          "STILL_ABSTAIN": 0
+        },
+        "tier4_local_codepi_8pairs_flips": 0,
+        "redacted_wp_10leads_static_triage": {
+          "leads_audited": 10,
+          "live_installs_sum": 36900,
+          "evidence_level": "Source-confirmed",
+          "novel_cvd_candidates_held": 2,
+          "low_or_edge_case": 4,
+          "patched_upstream": 2,
+          "false_positive": 2
+        },
+        "semgrep_findings_v34_5": 0,
+        "semgrep_rules_run_v34_5": 151,
+        "unit_tests_passed": 59,
+        "opencode_checker_zdr_verdict": "APPROVE",
+        "cumulative_vaults": 235
+      }
+    }
+  ],
+  "vault_count_total": 235,
+  "release_packs_verified": 7
+}

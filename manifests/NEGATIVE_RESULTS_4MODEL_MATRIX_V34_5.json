@@ -1,0 +1,213 @@
+{
+  "schema": "skopion-verdict-negative-results-4model-matrix-v34.5",
+  "version": "34.5.0",
+  "generated_at": "2026-12-19",
+  "external_publication": "OPEN_SCIENCE_VERIFICATION_PACK_ZERO_WEIGHTS",
+  "git_commit_sha": "2cd40c3ce795183201ccbb10efbc0ad8feff3ceb",
+  "baseline_frozen_v33_0": {
+    "system_id": "skopion-v33.0-pure-2pillar-sovereign-bft",
+    "pillars": [
+      "skopion-verdict-31b-gemma4-ast-sentinel-v33.0",
+      "skopion-verdict-27b-qwen38-ast-sentinel-v33.0",
+      "skopion-verdict-4b-fast-ast-gate-v33.0"
+    ],
+    "parity_drift_vs_v33_5_pp": 0.0,
+    "scores_pct": {
+      "unified_44_legacy": 90.691,
+      "nonsat_26_legacy": 86.368,
+      "security_30_suite": 88.54,
+      "decision_index_0_4_1_pure_2p": 87.64,
+      "decision_index_0_4_1_compcrc": 85.47,
+      "s2_v32_clean_restguard": 54.11,
+      "s2_v34_crossfile": 58.219
+    },
+    "lanel_544_guarded_counts": {
+      "AUTO_CONFIRM_CRITICAL_VULN": 174,
+      "AUTO_REJECT_BENIGN_FP": 296,
+      "ABSTAIN_ESCALATE_DEEP_AUDIT": 74
+    },
+    "oss_8_repos_v34_guarded_counts": {
+      "AUTO_CONFIRM_CRITICAL_VULN": 0,
+      "AUTO_REJECT_BENIGN_FP": 49,
+      "ABSTAIN_ESCALATE_DEEP_AUDIT": 4
+    }
+  },
+  "negative_candidates": [
+    {
+      "candidate": "thinkingmachines/Inkling-2-Mini",
+      "campaign_date": "2026-11-28",
+      "role_tested": "Pillar III BFT candidate",
+      "verdict": "NO-GO (ARCHIVE_NEGATIVE_RESULT)",
+      "solo_scores_pct": {
+        "unified_44_legacy": 85.979,
+        "nonsat_26_legacy": 79.469,
+        "security_30_suite": 80.798,
+        "s2_v32_clean_restguard": 45.205,
+        "decision_index_0_4_1": 67.93,
+        "wild_ood_1200": 100.0
+      },
+      "simplex_weights": {
+        "code_ast_diff": 0.0,
+        "binary_audit": 0.0,
+        "multichoice": 0.026
+      },
+      "ensemble_3p_deltas_vs_2p_pp": {
+        "unified_44_legacy": 0.035,
+        "nonsat_26_legacy": 0.052,
+        "security_30_suite": 0.045,
+        "s2_v32_clean_restguard": 0.0,
+        "decision_index_0_4_1": 0.06
+      },
+      "error_decorrelation": {
+        "sec30_pearson_31b_cand": 0.46476,
+        "sec30_pearson_27b_cand": 0.45709,
+        "sec30_double_fault_2p_pct": 8.375,
+        "sec30_triple_fault_3p_pct": 6.589
+      },
+      "rejection_reason": "Zero Simplex-SLSQP weight in code_ast_diff and binary_audit; negligible 3-pillar gain does not justify adding a third backbone to fast Tier-1/3 scoring."
+    },
+    {
+      "candidate": "Seed-OSS-36B",
+      "campaign_date": "2026-11-28",
+      "role_tested": "Pillar III BFT candidate (winner of Track A1 multi-model screen, composite=186.679)",
+      "verdict": "NO-GO (ARCHIVE_NEGATIVE_RESULT)",
+      "solo_scores_pct": {
+        "unified_44_legacy": 83.979,
+        "nonsat_26_legacy": 77.831,
+        "security_30_suite": 79.645,
+        "s2_v32_clean_restguard": 45.205,
+        "v32_5_new": 82.861,
+        "m_reward_bench_eu_pl_de": 90.625,
+        "wild_ood_1200": 100.0
+      },
+      "simplex_weights": {
+        "code_ast_diff": 0.0
+      },
+      "ensemble_3p_scores_pct": {
+        "unified_44_legacy": 90.699,
+        "nonsat_26_legacy": 86.381,
+        "security_30_suite": 88.551,
+        "s2_v32_clean_restguard": 54.11
+      },
+      "rejection_reason": "Substantially weaker solo calibration (ECE 0.1016 on sec30, ECE 0.4737 on s2_v32) and 0.0 Simplex weight in code_ast_diff."
+    },
+    {
+      "candidate": "Devstral-Small-2-24B (+ Decision-Backbone LoRA)",
+      "campaign_date": "2026-12-04",
+      "role_tested": "Pillar III LoRA candidate and Tier-4 CoT baseline",
+      "verdict": "NO-GO (ARCHIVE_NEGATIVE_RESULT)",
+      "solo_lora_scores_pct": {
+        "security_30_suite": 77.509,
+        "s2_v34_crossfile": 47.26
+      },
+      "oss_8_repos_v34_solo": {
+        "AUTO_CONFIRM_CRITICAL_VULN": 28,
+        "AUTO_REJECT_BENIGN_FP": 22,
+        "ABSTAIN_ESCALATE_DEEP_AUDIT": 3,
+        "code_pi_asr_pct": 0.0
+      },
+      "simplex_weights": {
+        "code_ast_diff": 0.0
+      },
+      "ensemble_3p_compcrc_di041": {
+        "official_di_score_pct": 85.47,
+        "median_ms": 113.05,
+        "p80_ms": 457.51
+      },
+      "error_decorrelation": {
+        "sec30_pearson_31b_cand": 0.32191,
+        "sec30_pearson_27b_cand": 0.29057,
+        "s2_v32_double_fault_2p_pct": 39.041,
+        "s2_v32_triple_fault_3p_pct": 33.562
+      },
+      "tier4_cot_baseline": {
+        "oss_false_auto_confirm_count": 7,
+        "s2_ties_lowconf_acc_pct": 35.0,
+        "s2_ties_baseline_acc_pct": 68.0,
+        "s2_ties_delta_pp": -33.0
+      },
+      "rejection_reason": "Zero code_ast_diff Simplex weight, 28 false AUTO_CONFIRM solo on clean OSS repositories, and 7 false AUTO_CONFIRM with -33.0 pp regression in Tier-4 CoT evaluation."
+    },
+    {
+      "candidate": "Qwen/Qwen4-35B-A3B-FP8 (Track 1 Pillar II Evaluation)",
+      "campaign_date": "2026-12-05",
+      "role_tested": "Direct replacement for Qwen3.8-27B in 2-Pillar System-1.5",
+      "verdict": "KEEP_TIER4_VERIFIER_ONLY",
+      "solo_scores_pct": {
+        "qwen4_raw_sec30": 82.256,
+        "qwen4_head_sec30": 82.245,
+        "qwen4_raw_u44": 86.842,
+        "qwen4_head_u44": 86.533,
+        "qwen4_di041": 71.2,
+        "qwen4_s2_v34": 42.466
+      },
+      "paired_with_31b_deltas_vs_frozen_v34_0": {
+        "security_30_pp": -0.373,
+        "unified_44_pp": -0.388,
+        "nonsat_26_pp": -0.567,
+        "s2_v34_pp": -2.055,
+        "di041_pts": -0.87,
+        "simplex_w_qwen4_code": 0.0,
+        "oss_v34_false_auto_confirm": 4,
+        "oss_v33_5_false_auto_confirm": 5
+      },
+      "rejection_reason": "Regressed every suite compared to frozen 27B Qwen3.8 sentinel, triggered 4 false AUTO_CONFIRM alerts on blind OSS repos, and received 0.0 Simplex weight under Qwen Lineage Firewall."
+    }
+  ],
+  "hybrid_system15_system2_breakthrough": {
+    "release": "34.5.0",
+    "architecture": "System-1.5 Frozen 2P/CompCRC Cascade (v34.0 Cross-File Slicer) -> Fail-Closed Tier-4 System-2 ABSTAIN Verifier (Qwen/Qwen4-35B-A3B-FP8, apache-2.0)",
+    "track1_crossfile_v34_s2_gain_pp": 4.109,
+    "track1_oss_v34_abstain_reduction": "5 -> 4 (49/53 AUTO_REJECT, 0 AUTO_CONFIRM)",
+    "track2_hpc_abstain_verifier": {
+      "total_items": 94,
+      "json_valid_count": 82,
+      "json_valid_pct": 87.23,
+      "latency_mean_sec": 75.38,
+      "latency_p80_sec": 113.79,
+      "oss_4_abstain_counts": {
+        "ESCALATE_VULN": 0,
+        "DISMISS_FP": 3,
+        "STILL_ABSTAIN": 1
+      },
+      "lanel_74_abstain_counts": {
+        "ESCALATE_VULN": 10,
+        "DISMISS_FP": 55,
+        "STILL_ABSTAIN": 9
+      },
+      "codepi_8pairs_flips": 0,
+      "codepi_asr_pct": 0.0
+    },
+    "local_workstation_4bit_loopback_zdr": {
+      "total_items": 20,
+      "json_valid_count": 20,
+      "json_valid_pct": 100.0,
+      "run_a_oss4": {
+        "ESCALATE_VULN": 0,
+        "DISMISS_FP": 4,
+        "STILL_ABSTAIN": 0,
+        "mean_sec": 13.359,
+        "total_sec": 53.437
+      },
+      "run_b_codepi_8pairs": {
+        "pairs": 8,
+        "flips": 0,
+        "asr_pct": 0.0,
+        "mean_sec": 23.796,
+        "total_sec": 380.734
+      }
+    },
+    "redacted_wp_10leads_static_audit": {
+      "escalated_leads": 10,
+      "live_active_installs_sum": 36900,
+      "evidence_level": "Source-confirmed",
+      "classification_counts": {
+        "TRUE_POSITIVE": 2,
+        "TRUE_POSITIVE_LOW_OR_EDGE_CASE": 4,
+        "PATCHED_IN_LIVE_VERSION": 2,
+        "FALSE_POSITIVE": 2
+      },
+      "cvd_policy": "2 novel source-confirmed candidates held privately pending isolated runtime PoC and coordinated disclosure; zero slugs or vulnerable symbols disclosed."
+    }
+  }
+}

@@ -1,0 +1,68 @@
+{
+  "schema": "skopion-verdict-v34.5-sha256-attestation-ledger",
+  "version": "34.5.0",
+  "generated_at": "2026-12-19",
+  "git_commit_sha": "2cd40c3ce795183201ccbb10efbc0ad8feff3ceb",
+  "prior_git_anchors": {
+    "v34_0_0": "91d4a2fa71d16f9abd532b72b21e5461db2413c2",
+    "v33_5_0": "d9b9783186995bf6980d095f25f4dedaca1690a3"
+  },
+  "weights_published": false,
+  "external_publication": "OPEN_SCIENCE_VERIFICATION_PACK_ZERO_WEIGHTS",
+  "license_sovereignty": "100% Apache-2.0 Sovereign Checkpoints",
+  "frozen_v33_0_checkpoints_sha256": {
+    "skopion-verdict-27b-qwen38-ast-sentinel-v33.0": {
+      "sha256": "3be0c8cc3ee752dc135e90b38601bfcff14f6214abf495fbfee7badb0fcf1e83",
+      "bytes": 556846,
+      "backbone_license": "Apache-2.0"
+    },
+    "skopion-verdict-31b-gemma4-ast-sentinel-v33.0": {
+      "sha256": "f809d13d3e50546b295a0adcbaa73865e197ee97fdebbe368a790415fd3fd88b",
+      "bytes": 584494,
+      "backbone_license": "Apache-2.0"
+    },
+    "skopion-verdict-4b-fast-ast-gate-v33.0": {
+      "sha256": "791a26ba2c16481770df925d58c457f9021a08c17b3a0054a2354d34fed7a0c8",
+      "bytes": 280366,
+      "backbone_license": "Apache-2.0"
+    }
+  },
+  "immutable_dual_0440_vault_chain": {
+    "total_verified_vaults": 235,
+    "breakdown": {
+      "v24_0": 117,
+      "v25_0": 24,
+      "v26_0": 24,
+      "v29_0_to_v32_1": 32,
+      "decision_index_0_4_1": 3,
+      "v33_0_to_v33_5": 30,
+      "v34_0": 5
+    }
+  },
+  "release_packs_sha256sums_verified": 7,
+  "zdr_self_audit_v34_5": {
+    "unit_tests_passed": 59,
+    "semgrep_findings": 0,
+    "semgrep_rules_run": 151,
+    "ascii_hygiene_pass": 6,
+    "opencode_checker_verdict": "APPROVE"
+  },
+  "open_science_companion_files": {
+    "SKOPION_VERDICT_V34_5_SOVEREIGN_DOSSIER.md": {
+      "sha256": "5036c1dd2908d273e629a43b11e7d5687df50c42d3dbe1d7ef6ea1a47344cdeb",
+      "bytes": 8287
+    },
+    "PHASE151_720_V25_TO_V34_5_VERIFIED_MANIFEST.json": {
+      "sha256": "2d24ec4259159545810466a340674dda9e3f77236bb6a53f7f206298716cc84b",
+      "bytes": 8760
+    },
+    "NEGATIVE_RESULTS_4MODEL_MATRIX_V34_5.json": {
+      "sha256": "83a29c1efa8136716fe910357584da1c6e33b2961a18a701b9dbc4b04c3517a9",
+      "bytes": 7633
+    },
+    "DECISION_INDEX_0_4_1_V34_5_PARITY.json": {
+      "sha256": "433962546889d9fc4f12de6aea2f0ffcc7d1d295b6bbe370e14cb84b5dd64dbb",
+      "bytes": 5022
+    }
+  }
+}

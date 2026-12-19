@@ -3,11 +3,11 @@
 </p>
 
 <p align="center">
-  <a href="https://doi.org/10.5281/zenodo.24591232"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24591232.svg" alt="DOI: 10.5281/zenodo.24591232" /></a>
+  <a href="https://doi.org/10.5281/zenodo.25422892"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.25422892.svg" alt="DOI: 10.5281/zenodo.25422892" /></a>
   <a href="https://doi.org/10.5281/zenodo.24005152"><img src="https://zenodo.org/badge/DOI/10.5281/zenodo.24005152.svg" alt="Concept DOI: 10.5281/zenodo.24005152" /></a>
   <a href="https://doi.org/10.5281/zenodo.24295340"><img src="https://img.shields.io/badge/Archived_v24.0_DOI-10.5281%2Fzenodo.24295340-4c6ef5" alt="Archived v24.0 DOI: 10.5281/zenodo.24295340" /></a>
   <a href="https://zenodo.org/communities/skopion-intelligence/"><img src="https://img.shields.io/badge/CERN_Zenodo_Community-SKOPION_Intelligence-024b80?logo=zenodo&logoColor=white" alt="CERN Zenodo Community" /></a>
-  <a href="https://www.kaggle.com/datasets/skopionintelligence/skopion-verdict-v20-singularity-benchmarks"><img src="https://img.shields.io/badge/Kaggle_Dataset-v33.5.0_%2B_240--Suite-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle Dataset" /></a>
+  <a href="https://www.kaggle.com/datasets/skopionintelligence/skopion-verdict-v20-singularity-benchmarks"><img src="https://img.shields.io/badge/Kaggle_Dataset-v34.5.0_%2B_240--Suite-20BEFF?logo=kaggle&logoColor=white" alt="Kaggle Dataset" /></a>
   <a href="https://huggingface.co/SKOPION-Intelligence"><img src="https://img.shields.io/badge/Hugging_Face-SKOPION--Intelligence-ffb000" alt="Hugging Face" /></a>
   <a href="https://orcid.org/0009-0002-1713-9490"><img src="https://img.shields.io/badge/ORCID-0009--0002--1713--9490-A6CE39?logo=orcid&logoColor=white" alt="ORCID 0009-0002-1713-9490" /></a>
   <a href="https://skopion.de/en/research-innovation/skopion-verdict-ai-research-program"><img src="https://img.shields.io/badge/EU_PIC-861665939-003399" alt="EU PIC 861665939" /></a>
@@ -24,25 +24,25 @@
 ---
 
 <a id="english-international-overview"></a>
-# SKOPION Intelligence — Sovereign Apache-2.0 AST-Sentinel, Decision Index 0.4.1, Code-PI Immunity & Cryptographic Decision AI (`v33.5.0` · Phases 1–675 · `v24.0` 240-Suite Baseline)
+# SKOPION Intelligence — Sovereign Apache-2.0 AST-Sentinel, Decision Index 0.4.1, Cross-File Slicing & Hybrid Tier-4 Verifier (`v34.5.0` · Phases 1–720 · `v24.0` 240-Suite Baseline)
 
 - **Official AI Research Program & Interactive Results Explorer (EN):** [https://skopion.de/en/research-innovation/skopion-verdict-ai-research-program](https://skopion.de/en/research-innovation/skopion-verdict-ai-research-program)
 - **Official AI Research Program & Interactive Results Explorer (DE):** [https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm](https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm)
 - **Official AI Research Program & Interactive Results Explorer (PL):** [https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict](https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict)
-- **Latest CERN / Zenodo Open-Science Deposit (`v33.5.0`, Phases 151–675):** [https://doi.org/10.5281/zenodo.24591232](https://doi.org/10.5281/zenodo.24591232) · **Concept DOI:** [https://doi.org/10.5281/zenodo.24005152](https://doi.org/10.5281/zenodo.24005152) · **Archived `v24.0` DOI:** [https://doi.org/10.5281/zenodo.24295340](https://doi.org/10.5281/zenodo.24295340)
+- **Latest CERN / Zenodo Open-Science Deposit (`v34.5.0`, Phases 151–720):** [https://doi.org/10.5281/zenodo.25422892](https://doi.org/10.5281/zenodo.25422892) · **Concept DOI:** [https://doi.org/10.5281/zenodo.24005152](https://doi.org/10.5281/zenodo.24005152) · **Archived `v33.5.0` DOI:** [https://doi.org/10.5281/zenodo.24591232](https://doi.org/10.5281/zenodo.24591232) · **Archived `v24.0` DOI:** [https://doi.org/10.5281/zenodo.24295340](https://doi.org/10.5281/zenodo.24295340)
 - **DACH Corporate Portal (DE):** [https://skopion.de](https://skopion.de) · Contact: `kontakt@skopion.de`
 - **European Services Portal (EN / PL):** [https://skopion.pl](https://skopion.pl) · Contact: `kontakt@skopion.pl`
 - **Headquarters:** Mönchengladbach, North Rhine-Westphalia, Germany (EU Horizon Europe PIC: `861665939` · EU Transparency Register: [`6754991107431-09`](https://transparency-register.europa.eu/apply-or-update/organisation-detail_en?id=6754991107431-09))
 - **Official Institutional & Social Channels:** [Bluesky (`@skopion.de`)](https://bsky.app/profile/skopion.de) · [Fediverse (`@skopion@skopion.de`)](https://social.skopion.de/@skopion) · [EU Transparency Register (`6754991107431-09`)](https://transparency-register.europa.eu/apply-or-update/organisation-detail_en?id=6754991107431-09) · [The CyberHive EUROPE](https://thecyberhive.eu/providers/skopion-intelligence) · [Marktplatz IT-Sicherheit](https://it-sicherheit.de/user/skopion+intelligence/) · [LinkedIn](https://www.linkedin.com/company/skopion-intelligence/) · [X (`@SkopionIntel`)](https://x.com/SkopionIntel)
 - **Evaluation Methodology & Proprietary Weights Disclosure:** All empirical evaluations were executed deterministically (`temperature = 0.0`, native precision) within approved German and European academic High-Performance Computing (HPC) research allocations (RWTH Aachen University & WestAI, EuroHPC JU / Forschungszentrum Jülich, GWDG Göttingen / KISSKI). Trained model weights and residual decision-head parameters remain 100% proprietary (`SKOPION Intelligence`). Zero model weights (`.pt`, `.safetensors`, `.bin`, `.gguf`) are published; complete evaluation summaries, conformal calibration profiles, OASIS SARIF v2.1.0 validation manifests, Goldilocks-field Freivalds `ZK-PCVC` commitments, and `SHA-256` attestation ledgers are openly released for independent verification.
 
-## Stage 8A–9 Release Highlights — `SKOPION Verdict v33.5.0` (Phases 151–675 · `100% Apache-2.0` Sovereign Backbones)
+## Release Highlights — `SKOPION Verdict v34.5.0` (Phases 151–720 · `git:2cd40c3c` · `100% Apache-2.0` Sovereign Backbones)
 
-- **Official Decision Index 0.4.1 (`13,180` queries, `0` errors):** **`87.64%`** `Pure-2Pillar-BFT` (`271.49 ms` median, `98.23%` `BFCL`, `93.51%` `CRUXEval`, `99.15%` `PhishNChips`), **`87.00%`** `31B` (`162.40 ms`), **`85.47%`** `CompCRC` (`113.05 ms` median, outperforming `karpo-31B` `87.04%`, `GLiDE 27B` `85.60%`, `d3-ultra-27B` `84.64%` references). False `code_ast_diff` routing triggers reduced from `1,970` to **`6 / 13,180`**.
-- **Multi-Suite Dominance (`v33.0`):** **#1** Unified Legacy 44 (`90.691%`, `11,354` items), **#1** Non-Saturated 26 (`86.368%`, `7,754` items), **#1** Security 30-Suite (`88.540%`, `8,848` items), **`100.00%`** Multi-Lang Real-CVE across all 5 tracks (`31B` & `4B`).
-- **Deterministic Code-PI Immunity:** **`0.00%` ASR** (`0` verdict flips) across `300 x 5` synthetic attacks (vs `5.32%–49.03%` unguarded baselines), `17` live internal/WP pairs (`max_prob_delta = 0.0`), and `8` live public OSS pairs.
-- **Blind Public Multi-Language OSS Benchmark (`v33.5.0`, `8` repos / `53` non-test candidates across Python, Go, Rust, TypeScript):** LangAware CompCRC (`alpha=0.005`, `non_php_tau1_floor=1.01`) reaches **`100.0%`** BFT agreement (vs `94.34%` standard CompCRC); CRISP (`q95=0.45`) reduces human triage workload by **`90.57%`** (`48 AUTO_REJECT`, `5 ABSTAIN`, `0` false `AUTO_CONFIRM`); OASIS SARIF v2.1.0 validated `53/53`.
-- **Independent ZDR Self-Audit & Threat-Model Calibration:** `Semgrep 1.186.0` **`0` findings** across `200` rules, `46/46` E2E unit tests passing, `Hermes ZDR` & `OpenCode Checker ZDR` (`VERDICT: APPROVE`), and **`230/230`** dual-`0440` immutable research vaults attested (`SHA-256`).
+- **Frozen Sentinel Parity (`0.0000 pp` Drift):** Frozen `v33.0` checkpoints remain unchanged (`Pure-2Pillar-BFT` **`87.64%`** Decision Index 0.4.1 across `13,180` queries / `0` errors / `271.49 ms` median, **`90.691%`** Unified 44, **`86.368%`** Non-Saturated 26, **`88.54%`** Security 30-Suite; `CompCRC` `85.47%` at `113.05 ms` with `6/13,180` false `code_ast_diff` triggers and `0` `BFCL`/`CRUXEval` triggers).
+- **4-Model Negative Ablation Matrix (Zero-Leakage `2,227`-Pair Corpus):** Every replacement candidate failed promotion with `0.0` Simplex weight in `code_ast_diff`: `thinkingmachines/Inkling-2-Mini` (`NO-GO`, DI `67.93%`, `sec30 80.798%`), `Seed-OSS-36B` (`NO-GO`, `sec30 79.645%`), `Devstral-Small-2-24B` LoRA (`NO-GO`, `28` false `AUTO_CONFIRM` solo on 8 OSS repos, Tier-4 CoT `-33.0 pp` on `S2` ties), and `Qwen/Qwen4-35B-A3B-FP8` Track 1 (`KEEP_TIER4_VERIFIER_ONLY`, `sec30 -0.373 pp`, `S2_v34 -2.055 pp`, DI `-0.87` pts).
+- **Cross-File Call-Graph AST Slicer (`v34.0.0`, `crossfile_slicer.py`):** Resolves cross-file callers and callee guards across Python, Go, Rust, TypeScript, JavaScript, and Java, lifting `S2` clean REST-guard accuracy from `54.11%` to **`58.219%`** (`+4.109 pp`), holding **`94.681%`** on `Hard Multi-Hop CVE`, keeping **`0.0%` Code-PI ASR** (`300` rows), and narrowing `8 OSS v34` (`53` candidates) to `0 AUTO_CONFIRM / 49 AUTO_REJECT / 4 ABSTAIN`.
+- **Fail-Closed Tier-4 System-2 ABSTAIN Verifier (`v34.5.0`, `tier4_verifier.py`):** Isolates `Qwen/Qwen4-35B-A3B-FP8` (`apache-2.0`) behind comment-PI stripping, loopback ZDR enforcement, and `<think>` truncation recovery (`STILL_ABSTAIN` fail-closed). HPC Track 2: **`82/94` (`87.23%`)** valid JSON, `0/8` Code-PI flips (`0.0% ASR`), `3/4` OSS `DISMISS_FP` (`0 ESCALATE_VULN`), `Lane-L 74` filtered to `10 ESCALATE_VULN / 55 DISMISS_FP / 9 STILL_ABSTAIN`. Local 4-bit loopback ZDR: **`20/20` (`100.0%`)** valid JSON, `4/4` OSS `DISMISS_FP`, `0/8` Code-PI flips.
+- **Redacted Static Triage & ZDR Verification Ledger:** Static source-to-sink audit across `10` escalated WordPress leads (`36,900` installs; plugin names withheld under OPSEC/CVD) found `2` `TRUE_POSITIVE` novel candidates held offline for CVD, `4` low/edge-case, `2` patched upstream, and `2` false positives. Release checks: **`59/59`** E2E tests OK, `Semgrep` (`p/python`, `151` rules) **`0` findings**, `ASCII_HYGIENE_PASS 6`, `opencode-m` ZDR review **`VERDICT: APPROVE`**, and **`235/235`** dual-`0440` immutable research vaults verified (`SHA-256`).
 
 ## Archived `v24.0 OMNI-SENTINEL` Baseline — `240` Suites (`238` External Strict Suites · `71,340` Evaluations / Model · `140` Models incl. `64` External Competitors)
 
@@ -67,11 +67,11 @@
 
 <a id="deutsch-dach--kritis-übersicht"></a>
 <details>
-<summary><strong>Deutsch — SKOPION Verdict v33.5.0 & v24.0 OMNI-SENTINEL KI-Forschungsprogramm (Phasen 1–675 · 240 Suiten)</strong></summary>
+<summary><strong>Deutsch — SKOPION Verdict v34.5.0 & v24.0 OMNI-SENTINEL KI-Forschungsprogramm (Phasen 1–720 · 240 Suiten)</strong></summary>
 
 ### Souveräne Apache-2.0 AST-Sentinel-, Code-PI- und Krypto-Entscheidungs-KI für KRITIS & Verteidigung
 - **Offizielles Dossier & Ergebnis-Explorer (DE):** [https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm](https://skopion.de/de/forschung-innovation/skopion-verdict-ki-forschungsprogramm)
-- **Veröffentlichung `v33.5.0` (DOI `10.5281/zenodo.24591232`):** **`87,64 %`** Decision Index 0.4.1 (`13.180` Anfragen, `Pure-2Pillar-BFT`), **#1** Legacy 44 (`90,691 %`), **#1** Non-Saturated 26 (`86,368 %`), **#1** Security 30-Suite (`88,540 %`), **`0,00 %`** Code-PI ASR, **`100,0 %`** LangAware-CompCRC-Übereinstimmung und **`90,57 %`** CRISP-Arbeitslastreduktion über `8` blinde Multi-Lang-OSS-Repositories (`Python/Go/Rust/TypeScript`), `Semgrep 0` Befunde (`200` Regeln), `46/46` E2E-Tests, `230/230` unveränderliche Forschungs-Vaults.
+- **Veröffentlichung `v34.5.0` (DOI `10.5281/zenodo.25422892` · Archiv `v33.5.0` DOI `10.5281/zenodo.24591232`):** Bewahrt exakt `0,0000 pp` Drift auf den eingefrorenen `v33.0`-Modellen (**`87,64 %`** Decision Index 0.4.1, **`90,691 %`** Legacy 44, **`88,54 %`** Security 30-Suite), erweitert `S2` per Cross-File-Slicing auf **`58,219 %`** (`+4,109 pp`), dokumentiert `4` verworfene Modellkandidaten (`Simplex = 0,0` in `code_ast_diff`) und isoliert `Qwen4-35B-A3B-FP8` im fail-closed Tier-4 System-2 Loopback-ZDR-Verifizierer (`82/94` valides JSON im HPC-Lauf, `20/20` lokal, `0,00 %` Code-PI ASR, `59/59` Tests, `Semgrep 0/151`, `235/235` unveränderliche Forschungs-Vaults).
 - **Archivierte Basis `v24.0 OMNI-SENTINEL` (DOI `10.5281/zenodo.24295340`):** Platz #1 Global (`99,92 %` Strict-238 über `240` Suiten / `140` Modelle). Trainingsgewichte verbleiben zu 100 % proprietär.
 
 </details>
@@ -80,11 +80,11 @@
 
 <a id="polski-przegląd-programu-badawczego"></a>
 <details>
-<summary><strong>Polski — Program Badawczy AI SKOPION Verdict v33.5.0 i v24.0 OMNI-SENTINEL (Fazy 1–675 · 240 Benchmarków)</strong></summary>
+<summary><strong>Polski — Program Badawczy AI SKOPION Verdict v34.5.0 i v24.0 OMNI-SENTINEL (Fazy 1–720 · 240 Benchmarków)</strong></summary>
 
 ### Suwerenne Modele Decyzyjne Apache-2.0 AST-Sentinel, Odporność Code-PI i Zobowiązania Zero-Knowledge (`ZK-PCVC`)
 - **Oficjalna dokumentacja i eksplorator wyników (PL):** [https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict](https://skopion.de/pl/badania-innowacje/program-badawczy-ai-skopion-verdict)
-- **Wydanie `v33.5.0` (DOI `10.5281/zenodo.24591232`):** **`87,64%`** Decision Index 0.4.1 (`13 180` zapytań, `Pure-2Pillar-BFT`), **#1** Legacy 44 (`90,691%`), **#1** Non-Saturated 26 (`86,368%`), **#1** Security 30-Suite (`88,540%`), **`0,00%`** Code-PI ASR, **`100,0%`** zgodności LangAware CompCRC oraz **`90,57%`** redukcji nakładu pracy CRISP w ślepym benchmarku `8` publicznych repozytoriów OSS (`Python/Go/Rust/TypeScript`), `Semgrep 0` alertów (`200` reguł), `46/46` testów E2E, `230/230` kryptograficznie weryfikowanych sejfów badawczych.
+- **Wydanie `v34.5.0` (DOI `10.5281/zenodo.25422892` · Archiwum `v33.5.0` DOI `10.5281/zenodo.24591232`):** Zachowuje parytet `0,0000 pp` na zamrożonych wagach `v33.0` (**`87,64%`** Decision Index 0.4.1, **`90,691%`** Legacy 44, **`88,54%`** Security 30-Suite), podnosi `S2` przez Cross-File AST Slicer do **`58,219%`** (`+4,109 pp`), dokumentuje `4` odrzucone modele kandydujące (`w_code = 0,0`) oraz izoluje `Qwen4-35B-A3B-FP8` wyłącznie w weryfikatorze Tier-4 System-2 loopback ZDR (`82/94` poprawnych JSON na HPC, `20/20` lokalnie, `0,00%` Code-PI ASR, `59/59` testów E2E, `Semgrep 0/151`, `235/235` sejfów badawczych).
 - **Zarchiwizowana baza `v24.0 OMNI-SENTINEL` (DOI `10.5281/zenodo.24295340`):** #1 na świecie (`99,92%` Strict-238 w ramach `240` benchmarków / `140` modeli). Wagi modeli pozostają w 100% własnościowe.
 
 </details>
@@ -92,13 +92,20 @@
 
 ## Included Open Verification Artifacts (`manifests/`, `docs/`, `verdict/` — Zero Proprietary Weights)
 
-### Latest Release — `v33.5.0` (Phases 151–675 · DOI `10.5281/zenodo.24591232`)
+### Latest Release — `v34.5.0` (Phases 151–720 · DOI `10.5281/zenodo.25422892`)
+- [`docs/SKOPION_VERDICT_V34_5_SOVEREIGN_DOSSIER.md`](docs/SKOPION_VERDICT_V34_5_SOVEREIGN_DOSSIER.md)
+- [`manifests/PHASE151_720_V25_TO_V34_5_VERIFIED_MANIFEST.json`](manifests/PHASE151_720_V25_TO_V34_5_VERIFIED_MANIFEST.json)
+- [`manifests/NEGATIVE_RESULTS_4MODEL_MATRIX_V34_5.json`](manifests/NEGATIVE_RESULTS_4MODEL_MATRIX_V34_5.json)
+- [`manifests/DECISION_INDEX_0_4_1_V34_5_PARITY.json`](manifests/DECISION_INDEX_0_4_1_V34_5_PARITY.json)
+- [`manifests/V34_5_SHA256_ATTESTATION_LEDGER.json`](manifests/V34_5_SHA256_ATTESTATION_LEDGER.json)
+- [`manifests/skopionVerdictExplorerData.json`](manifests/skopionVerdictExplorerData.json) *(Synced `v24.0` 240-suite matrix + `v34.5.0` program metadata)*
+
+### Prior Release — `v33.5.0` (Phases 151–675 · DOI `10.5281/zenodo.24591232`)
 - [`docs/SKOPION_VERDICT_V33_5_SOVEREIGN_DOSSIER.md`](docs/SKOPION_VERDICT_V33_5_SOVEREIGN_DOSSIER.md)
 - [`manifests/PHASE151_675_V25_TO_V33_5_VERIFIED_MANIFEST.json`](manifests/PHASE151_675_V25_TO_V33_5_VERIFIED_MANIFEST.json)
 - [`manifests/DECISION_INDEX_0_4_1_V33_EMPIRICAL_SCORES.json`](manifests/DECISION_INDEX_0_4_1_V33_EMPIRICAL_SCORES.json)
 - [`manifests/PUBLIC_OSS_MULTILANG_V33_5_VERIFIED.json`](manifests/PUBLIC_OSS_MULTILANG_V33_5_VERIFIED.json)
 - [`manifests/V33_5_SHA256_ATTESTATION_LEDGER.json`](manifests/V33_5_SHA256_ATTESTATION_LEDGER.json)
-- [`manifests/skopionVerdictExplorerData.json`](manifests/skopionVerdictExplorerData.json) *(Synced `v24.0` 240-suite matrix + `v33.5.0` program metadata)*
 
 ### Archived Baselines (`v20.0 – v24.0 OMNI-SENTINEL`)
 - [`manifests/PHASE121_150_V24_OMNI_SENTINEL_240SUITES_100PCT_VERIFIED.json`](manifests/PHASE121_150_V24_OMNI_SENTINEL_240SUITES_100PCT_VERIFIED.json)

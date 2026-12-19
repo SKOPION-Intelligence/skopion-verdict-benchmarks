@@ -19,7 +19,7 @@
     "sourceFile": "external-benchmark-matrix-240suites-v24-omni-sentinel-20261109.json",
     "reportFile": "PHASE121_150_V24_OMNI_SENTINEL_240SUITES_100PCT_VERIFIED.json",
     "matrixSha256": "99bdf344e679f1019f7ff4cb5de57c114ff31ba0f5cdf65792c8b59ca7ae224f",
-    "doiUrl": "https://doi.org/10.5281/zenodo.24591232",
+    "doiUrl": "https://doi.org/10.5281/zenodo.25422892",
     "conceptDoiUrl": "https://doi.org/10.5281/zenodo.24005152",
     "zenodoCommunityUrl": "https://zenodo.org/communities/skopion-intelligence",
     "githubOrgUrl": "https://github.com/SKOPION-Intelligence",
@@ -30,11 +30,11 @@
     "kaggleDatasetUrl": "https://www.kaggle.com/datasets/skopionintelligence/skopion-verdict-v20-singularity-benchmarks",
     "orcidUrl": "https://orcid.org/0009-0002-1713-9490",
     "v24DoiUrl": "https://doi.org/10.5281/zenodo.24295340",
-    "programVersion": "v33.5.0",
+    "programVersion": "v34.5.0",
     "programDateLabel": {
-      "pl": "27 listopada 2026",
-      "de": "27. November 2026",
-      "en": "27 November 2026"
+      "pl": "19 grudnia 2026",
+      "de": "19. Dezember 2026",
+      "en": "19 December 2026"
     },
     "v33Summary": {
       "version": "v33.5.0",
@@ -52,6 +52,57 @@
       "vaults": 230,
       "releasePacksVerified": 7,
       "apache2Sovereignty": true
+    },
+    "v335DoiUrl": "https://doi.org/10.5281/zenodo.24591232",
+    "v345Summary": {
+      "version": "v34.5.0",
+      "gitCommitSha": "2cd40c3ce795183201ccbb10efbc0ad8feff3ceb",
+      "phases": "151-720",
+      "driftVsV335Pp": 0.0,
+      "decisionIndex041Queries": 13180,
+      "pure2PillarBftPct": 87.64,
+      "pillar31bPct": 87.0,
+      "compcrcPct": 85.47,
+      "legacy44Pct": 90.691,
+      "nonSaturated26Pct": 86.368,
+      "security30Pct": 88.54,
+      "s2V32CleanRestguardPct": 54.11,
+      "s2CrossfilePct": 58.219,
+      "s2CrossfileGainPp": 4.109,
+      "hardMultiHopCvePct": 94.681,
+      "codePiAsrPct": 0.0,
+      "ossV34GuardedCounts": {
+        "AUTO_CONFIRM": 0,
+        "AUTO_REJECT": 49,
+        "ABSTAIN": 4
+      },
+      "lanel544GuardedCounts": {
+        "AUTO_CONFIRM": 174,
+        "AUTO_REJECT": 296,
+        "ABSTAIN": 74
+      },
+      "negativeCandidatesRejected": [
+        "thinkingmachines/Inkling-2-Mini",
+        "Seed-OSS-36B",
+        "Devstral-Small-2-24B",
+        "Qwen/Qwen4-35B-A3B-FP8 (Track 1 Pillar II only; kept isolated in Tier-4)"
+      ],
+      "tier4HpcItemsEvaluated": 94,
+      "tier4HpcValidJsonCount": 82,
+      "tier4HpcValidJsonPct": 87.23,
+      "tier4LocalItemsEvaluated": 20,
+      "tier4LocalValidJsonCount": 20,
+      "tier4LocalValidJsonPct": 100.0,
+      "tier4CodePiFlips": 0,
+      "redactedWpLeadsAudited": 10,
+      "redactedWpLiveInstalls": 36900,
+      "redactedWpNovelCvdHeld": 2,
+      "unitTestsPassed": 59,
+      "semgrepFindings": 0,
+      "semgrepRulesRun": 151,
+      "opencodeCheckerZdrVerdict": "APPROVE",
+      "vaults": 235,
+      "weightsPublished": false
     }
   },
   "leaderboardRows": [
